@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "964887032786",
+    "firebase_url": "https://vidyavahini-5f3d3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "vidyavahini-5f3d3",
+    "storage_bucket": "vidyavahini-5f3d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964887032786:android:d63afe28771a75d3214e0b",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.vidyavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1Z9mbvPfdG_NdeLczVt9WV2ctHW_I1mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

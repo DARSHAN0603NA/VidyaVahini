@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vidya-Vahini</string>
+    <string name="title_select_route">Select Your Route</string>
+    <string name="btn_ping">Bus Ping</string>
+    <string name="btn_breakdown">Report Breakdown</string>
+    <string name="btn_safe_reach">Safe-Reach</string>
+    <string name="no_pings_yet">No pings yet. Be the first to ping the bus!</string>
+    <string name="loading_routes">Loading routes…</string>
+</resources>

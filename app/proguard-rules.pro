@@ -1,0 +1,3 @@
+-keep class com.mindmatrix.vidyavahini.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
